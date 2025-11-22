@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Camp</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="border-b px-8 py-4 flex bg-indigo-950 justify-between items-center text-white">
+    <div class="flex items-center gap-2 font-bold">
+      <img src="assets/logo_transparent.png" alt="logo profile-page"
+        class="max-h-[100px] rounded-full object-cover">
+    </div>
+
+    <nav class="space-x-6 text-3xl font-semibold">
+        <a href="#home" class="hover:text-gray-400">Home</a>
+        <a href="#profile" class="hover:text-gray-400">Our Profile</a>
+        <a href="#porto" class="hover:text-gray-400">Portofolio</a>
+        <a href="#mess-u" class="hover:text-gray-400">Message Us</a>
+    </nav>
+  </header>
+
+  <!-- Content -->
+  <section class="px-8 py-12 border-b" id="profile">
+    <h2 class="text-6xl font-semibold" id="welcome-speech">Halo, Welcome To Website</h2>
+    <p class=" text-3xl text-gray-600 mt-1">Ini adalah website Coding Camp by RevoU.</p>
+    <div class="relative w-full overflow-hidden mt-10" id="carousel-wrapper">
+    <div id="carousel-cards" class="flex transition-transform duration-700">
+
+        <div class="min-w-full bg-cyan-600 rounded-xl p-10 text-white shadow-lg">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        
+                <!-- FOTO -->
+                <div class="flex justify-center">
+                    <img src="assets/profile.png" 
+                         alt="foto profil"
+                         class="h-[300px] object-cover">
+                </div>
+
+                <!-- TEXT -->
+                <div class="md:col-span-2 space-y-3">
+                    <h2 class="text-5xl font-bold">Azhar Darryl Ravysa</h2>
+                    <p class="leading-relaxed text-3xl">
+                        I am an Informatics Engineering student at the State University of Surabaya with hands-on experience in IT support, data processing, and data-driven decision making. I am particularly interested in system optimization, troubleshooting, and the development of efficient technology solutions that improve user productivity. Through academic projects and real-world practice, I have gained strong analytical skills and a solid understanding of modern information technologies.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="min-w-full bg-red-600 rounded-xl p-10 text-white shadow-l">
+            <div class="mt-4">
+            <h3 class="text-4xl font-semibold mb-3">Technical Skills</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+                <div class="mb-4">
+                    <div class="flex justify-between mb-1">
+                        <span>HTML</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="w-full bg-white/30 rounded-full h-3">
+                        <div class="bg-white h-3 rounded-full skill-bar" style="width: 90%"></div>
+                    </div>
+                </div>
+            
+                <div class="mb-4">
+                    <div class="flex justify-between mb-1">
+                        <span>CSS</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="w-full bg-white/30 rounded-full h-3">
+                        <div class="bg-white h-3 rounded-full skill-bar" style="width: 80%"></div>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <div class="flex justify-between mb-1">
+                        <span>JavaScript</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="w-full bg-white/30 rounded-full h-3">
+                        <div class="bg-white h-3 rounded-full skill-bar" style="width: 70%"></div>
+                    </div>
+                </div>
+            
+                <div class="mb-4">
+                    <div class="flex justify-between mb-1">
+                        <span>PHP</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="w-full bg-white/30 rounded-full h-3">
+                        <div class="bg-white h-3 rounded-full skill-bar" style="width: 55%"></div>
+                    </div>
+                </div>
+            
+                <div class="mb-4">
+                    <div class="flex justify-between mb-1">
+                        <span>SQL</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="w-full bg-white/30 rounded-full h-3">
+                        <div class="bg-white h-3 rounded-full skill-bar" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <button onclick="prevSlide()" 
+            class="absolute top-1/2 left-6 -translate-y-1/2 bg-black/40 hover:bg-black/60 transition p-3 text-white rounded-full">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <button onclick="nextSlide()" 
+            class="absolute top-1/2 right-6 -translate-y-1/2 bg-black/40 hover:bg-black/60 transition p-3 text-white rounded-full">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+</div>
+
+  </section>
+
+  <!-- PORTO -->
+  <section class="px-8 py-12 border-b" id="porto">
+  <h3 class="text-6xl font-semibold mb-6">My Porto</h3>
+  <hr class="border-2 border-gray-300">
+  <br>
+  <div class="flex flex-col md:flex-row items-center md:items-start justify-between gap-10">
+
+    <div class="md:w-1/2">
+      <h4 class="text-3xl font-semibold mb-2">Lampiran Portofolio</h4>
+      <p class=" text-3xl leading-relaxed">
+        This section contains some of the work that I have developed
+        as a form of experience and ability in building digital projects.
+        Each attachment reflects process, creativity, and responsibility
+        that I hold in completing a job professionally.
+        or u can check on <a href="https://github.com/AzDar-Vs" class="underline">here</a>
+      </p>
+    </div>
+
+    <div class="md:w-1/2 flex justify-center">
+      <div class="text-center">
+        <img src="assets/lampiran-porto 1.png" 
+             alt="Lampiran Portofolio" 
+             class="w-64 rounded-lg shadow-md mb-2">
+        <p class="font-semibold">CLOTH.Es</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- MESSAGE -->
+  <section class="px-8 py-12 flex flex-col md:flex-row gap-10 bg-indigo-950">
+    
+    <!-- FORM -->
+    <form id="message-form" class="flex-1 space-y-3 text-white">
+      <div>
+        <label class="block text-lg mb-1">Nama:</label>
+        <input id="name" type="text" class="w-full border rounded px-3 py-2" placeholder="Masukkan nama">
+      </div>
+
+      <div>
+        <label class="block text-lg mb-1">Tanggal Lahir:</label>
+        <input id="birthdate" type="date" class="w-full border rounded px-3 py-2">
+      </div>
+
+      <div>
+        <label class="block text-lg mb-1">Jenis Kelamin:</label>
+        <select id="gender" class="w-full border rounded px-3 py-2">
+          <option value="Laki-laki">Laki-laki</option>
+          <option value="Perempuan">Perempuan</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-lg mb-1">Pesan:</label>
+        <textarea id="message" class="w-full border rounded px-3 py-2 h-28" placeholder="Tuliskan pesan..."></textarea>
+      </div>
+
+      <button type="button" id="submit-btn" 
+              class="w-full bg-gray-400 text-dark py-2 rounded hover:bg-gray-900">
+        Submit
+      </button>
+    </form>
+
+    <!-- INFO BOX -->
+    <div class="flex-1 bg-gray-100 border rounded p-5 text-sm leading-relaxed">
+      <p><b>Current time:</b></p>
+      <p id="time" class="mb-4"></p>
+      
+      <div id="output" class="space-y-2">
+        <p><b>Name:</b> <span id="result-name">-</span></p>
+        <p><b>Gender:</b> <span id="result-gender">-</span></p>
+        <p><b>Message:</b> <span id="result-message">-</span></p>
+      </div>
+    </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center border-t text-xl text-gray-500">
+    © 2025 Azhar DR. Designed with precision.
+  </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
